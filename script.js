@@ -286,5 +286,5 @@ do {
 } while (opcion !== 0)
 
 await mongoose.disconnect()
-console.log('👋 Hasta luego')
+console.log('👋 Hasta luegoo')
 process.exit(0)
